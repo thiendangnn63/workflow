@@ -46,3 +46,4 @@ In a game repo:
 7. Never publish the game, create paid products, or spend money.
 8. Every workflow repo uses the personal GitHub account `thiendangnn63`: remote `git@github.com-personal:<owner>/<repo>.git`, `user.name`/`user.email` set in the repo only (never global). Never push to any other account.
 9. Every third-party asset needs a source and a license line before it is used.
+10. Use Roblox Studio MCP for Studio edits, inspection, playtests, and captures. Leave desktop input and window focus to the user. If MCP cannot perform a step, continue from repo-local files or offline previews and report the remaining Studio check.

@@ -1,0 +1,5 @@
+# Components and theming
+
+- Put color, typography, spacing and motion defaults in the theme owner already used by the surface. A framework token module and native `StyleSheet` are both viable. Assign each styled property to one owner to prevent an explicit Instance property or render update from fighting a style rule. [UI Styling](https://create.roblox.com/docs/ui/styling)
+- Have the parent own layout and pass variants, state and callbacks to the shared kit. Stable item IDs keep selection and pending/error state attached to the correct row when a list changes. A shop should represent empty results, lookup failure and in-flight actions without changing the underlying grant rules.
+- For a React package change, confirm the renderer, hooks and any test renderer resolve compatible runtime imports. Use a small mount/unmount smoke test with a hooked component and confirm the lockfile resolves on a clean install. [React Luau](https://github.com/Roblox/react-lua), [Wally package metadata](https://github.com/UpliftGames/wally-index/tree/main/roblox)

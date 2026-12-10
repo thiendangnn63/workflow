@@ -1,0 +1,6 @@
+# Platform figures and project targets
+
+- A 60 FPS frame has about 16.67 ms. Use the project's desired frame rate and a measured device baseline to set acceptable sustained and tail frame times. [Identify performance issues](https://create.roblox.com/docs/performance-optimization/identify), checked 2026-12-10.
+- Roblox documents server memory capacity as 6.25 GiB plus 100 MiB per peak connected player, and advises keeping usage below 50% of capacity. Record peak player count when comparing server memory. Its cited 2–3% crash-rate range is a reason to investigate within the game's context. [Identify performance issues](https://create.roblox.com/docs/performance-optimization/identify), checked 2026-12-10.
+- Roblox describes a maximum server heartbeat of 60 steps per second. Investigate sustained shortfalls alongside frame and job timing. [Identify performance issues](https://create.roblox.com/docs/performance-optimization/identify), checked 2026-12-10.
+- The MicroProfiler red frame bar includes a GPU-wait threshold of 2.5 ms in addition to the render time exceeding job time. Use labels and measured frame duration when diagnosing. [MicroProfiler frame-time graph](https://create.roblox.com/docs/performance-optimization/microprofiler#frame-time-graph).
