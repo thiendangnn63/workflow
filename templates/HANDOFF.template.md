@@ -23,7 +23,7 @@ Don't change them; list what change is needed and why.
 
 ## Tests
 - Added: (file and what each covers)
-- `scripts/check`: pass / fail (paste the failing part)
+- `lune run check`: pass / fail (paste the failing part)
 
 ## Known gaps and risks
 -

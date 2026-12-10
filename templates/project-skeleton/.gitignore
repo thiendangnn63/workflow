@@ -1,0 +1,16 @@
+# Wally packages (run: wally install)
+/Packages
+/ServerPackages
+/DevPackages
+
+# Built place files (run: rojo build, or lune run check)
+/build
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Generated
+sourcemap.json
+# selene's Roblox standard library (lune run check generates it)
+roblox.yml

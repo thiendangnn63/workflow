@@ -50,6 +50,6 @@ Rule: no file is owned by both. If a task needs a file the other agent owns, the
 - [ ] Both handoffs written
 - [ ] Merged into `feature/Fn`, `merge.md` written
 - [ ] Review clean (max 3 rounds, then blocker in `STATE.md`)
-- [ ] `scripts/check` green on `feature/Fn`
+- [ ] `lune run check` green on `feature/Fn`
 - [ ] Merged to `main`, tagged `Fn-done`, `STATE.md` updated
 - [ ] New human-testable behaviors added to `TEST_CHECKLIST.md`

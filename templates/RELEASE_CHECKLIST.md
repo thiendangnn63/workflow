@@ -38,7 +38,7 @@ Agents prepare everything. `[human]` items need the Creator Dashboard, money or 
 - [ ] Error reporting in place
 
 ## Final run
-- [ ] `scripts/check` green on the exact commit being published; commit tagged `v<version>`
+- [ ] `lune run check` green on the exact commit being published; commit tagged `v<version>`
 - [ ] [human] Gate 5: published (date, version)
 - [ ] Smoke test on the live place after publishing
 

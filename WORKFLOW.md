@@ -23,11 +23,11 @@ Stage 0 (skill research) runs once to fill `skills/` and is refreshed when Roblo
 ## Where things are
 
 In this folder:
-- `skills/`: Roblox skills, one folder per topic (being built)
+- `skills/`: Roblox skills, one folder per topic (being built); `skills/README.md` lists them and their status
 - `templates/`: files copied into each game repo's `.workflow/` at kickoff
 - `assets/` and `assets/ASSETS.md`: reusable assets and their catalog (being built)
 - `routing/ROUTING.md`: which agent does which kind of task (being built)
-- `scripts/`: kickoff, feature-start and check scripts (being built)
+- `scripts/`: kickoff and feature-start scripts (being built); the check script ships in the skeleton as `.lune/check.luau`
 
 In a game repo:
 - `.workflow/STATE.md`: current stage, current feature, decisions, blockers. **Read it first.**
@@ -41,7 +41,7 @@ In a game repo:
 2. Build to the GDD. If it doesn't answer your question, pick the option most consistent with it, log the decision in `STATE.md`, and keep going. Stop for the human only when the choice is expensive to reverse: saved data schema, monetization, or player-visible behavior that contradicts the GDD.
 3. Only edit files your task owns (listed in `FEATURE.md`). If you need a change outside them, say so in your handoff instead.
 4. Write your handoff (`features/Fn/<agent>.md`) before you stop, even if the work is unfinished.
-5. Run the repo's `scripts/check` before you call anything done.
+5. Run `lune run check` before you call anything done.
 6. Never tick `[human]` items in any checklist.
 7. Never publish the game, create paid products, or spend money.
 8. Every workflow repo uses the personal GitHub account `thiendangnn63`: remote `git@github.com-personal:<owner>/<repo>.git`, `user.name`/`user.email` set in the repo only (never global). Never push to any other account.

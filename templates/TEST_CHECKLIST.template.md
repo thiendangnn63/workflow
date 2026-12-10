@@ -1,7 +1,7 @@
 # Test checklist: <Game name>
 
 Tags:
-- `[auto]`: ticked only when the named test passes in `scripts/check`
+- `[auto]`: ticked only when the named test passes in `lune run check`
 - `[human]`: ticked only by the human. Agents never tick these.
 - `[auto→human]`: a script exists but needs a human to run or judge it (e.g. multi-client)
 

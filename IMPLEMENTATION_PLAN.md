@@ -22,7 +22,8 @@ Workflow/
 │   ├── roblox-testing/
 │   ├── roblox-monetization/
 │   ├── roblox-performance/
-│   └── roblox-release/
+│   ├── roblox-release/
+│   └── roblox-visual-modelling/  # built by Codex outside stage 0
 ├── research/                  # Raw notes and sources from skill research (stage 0)
 ├── templates/                 # Copied into each game repo at kickoff
 │   ├── STATE.template.md
@@ -99,6 +100,7 @@ Done once to seed `skills/`, then re-run when Roblox ships something that change
 - **monetization**: Developer Products vs Game Passes, idempotent `ProcessReceipt`, pricing norms.
 - **performance**: MicroProfiler, script activity, streaming, part counts, mobile memory budgets.
 - **release**: experience questionnaire / maturity labels, thumbnails and icon specs, place settings, analytics, rollback plan.
+- **visual-modelling**: being written by Codex as its own piece of work, not through the research steps above. When it lands it still gets step 2 (the other agent reviews it) and the test prompt below.
 
 **Done when:** every topic has a SKILL.md that both agents have reviewed, and a short test prompt per skill shows the agent actually applies it.
 
@@ -193,7 +195,7 @@ Agents add every human-testable behavior they build to `TEST_CHECKLIST.md` as th
 
 - `scripts/kickoff` — create the game repo from `templates/project-skeleton`, copy templates into `.workflow/`, set the repo's git identity to the personal account `thiendangnn63`.
 - `scripts/feature-start Fn` — create the three branches and two worktrees.
-- `scripts/check` — `stylua --check`, `selene`, Lune tests, engine tests; prints progress (done/total, elapsed) and exits non-zero on any failure. Both agents run the same script, so "it passes" means the same thing for both.
+- `lune run check` (lives in the game repo as `.lune/check.luau`, from the skeleton) — `stylua --check`, `selene`, `rojo build`, Lune tests, engine tests (not wired yet); prints progress (done/total, elapsed) and exits non-zero on any failure. Both agents run the same script, so "it passes" means the same thing for both.
 
 ---
 
@@ -304,7 +306,7 @@ It should say, in under a page:
 ## 11. Build order for this folder
 
 1. Write `WORKFLOW.md` and the `templates/*.md` files (they're mostly the sections above, turned into fill-in forms).
-2. Build `templates/project-skeleton/` from what already works in `RandomRNG_v0` (Rojo, Wally, Selene, rokit configs), adding StyLua, Lune, Jest-Lua, and `scripts/check`. Confirm `scripts/check` runs green on an empty project.
+2. ~~Build `templates/project-skeleton/`~~ Done: rokit (adds StyLua 2.6.0, Lune 0.11.2), Rojo layout, Wally, Selene, StyLua, a Lune unit-test runner and `lune run check`, green on the empty skeleton. Jest-Lua engine tests are still to wire (needs a headless runner; decide in skill research).
 3. Run stage 0 skill research and install the skills.
 4. Run model routing research and write `routing/ROUTING.md`.
 5. Write `scripts/kickoff` and `scripts/feature-start`.
