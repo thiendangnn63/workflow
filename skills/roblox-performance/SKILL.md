@@ -56,8 +56,9 @@ Details, hotkeys, dump paths, capture limits and agent access: [profilers.md](re
   animation, networking). Blue: render wall time > jobs wall time. Red: render-bound *and* GPU wait
   > 2.5 ms. The colour only points; the timing labels and the frame duration name the bottleneck.
 - **Targets are project data.** 16.67 ms is what a 60 FPS frame takes, not a universal budget.
-  Set targets per game from a baseline on its target devices, store them in
-  `.workflow/perf/TARGETS.md`, and log the decision in `.workflow/STATE.md`.
+  Set targets per game from a baseline on its target devices and store them in
+  `.workflow/perf/TARGETS.md`.
+- Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
 - **Platform limits are sourced and dated.** Server memory capacity is 6.25 GiB + 100 MiB x peak
   players, and Roblox advises staying below 50% of it (capacity is not headroom). Server heartbeat
   is capped at 60. A client crash rate above 2-3% in the Performance Dashboard is a signal to investigate, not a pass line. Sources and

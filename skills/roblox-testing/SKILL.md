@@ -7,6 +7,8 @@ description: Design and run Roblox Luau tests across Lune, Jest Roblox, Studio p
 
 Use `roblox-development` to identify the target place and Studio mode. Choose the lowest test tier that can observe the behavior. Report the command, revision, environment, test count, result and any outstanding evidence.
 
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
+
 ## Choose a tier
 
 | Behavior | Environment | Evidence |

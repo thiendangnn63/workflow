@@ -7,6 +7,8 @@ description: Prepare Roblox release candidates, publishing and audience checks, 
 
 Use the project's release checklist and `.workflow/STATE.md` where present. In BOBLO the human owns the public publish, spending, content questionnaire answers and `[human]` sign-off. Prepare the artifacts, evidence and handoff for that owner.
 
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
+
 ## Prepare the candidate
 
 1. Record the repository commit, build output and owner, universe ID, start place and other affected place IDs. Map each place to its build file, expected version, and current known-good version. Run the normal build gate on that revision and smoke-test the candidate in an authorized private experience with isolated stores. Confirm exact place/version in a hosted run when applicable.

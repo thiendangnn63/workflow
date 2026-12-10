@@ -7,6 +7,8 @@ description: Implement and review Roblox purchase flows, repeatable developer pr
 
 Use repeatable developer products for repeat purchases and passes for standing entitlements. Get product and pass IDs from the game's server-owned configuration. In BOBLO, product creation, price changes and real purchases belong to the human release owner. Check current Roblox guidance for the intended product type and region.
 
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
+
 ## Process developer product receipts
 
 1. Give receipt registration one server owner. Use the existing `ProcessReceipt` path or a verified `BindReceiptHandler` route for the intended type and product IDs. A matching binding takes precedence for developer products, and unmatched developer product receipts fall through to `ProcessReceipt`. Keep that fallback intentional. A bound callback returns `Enum.ReceiptDecision`; `ProcessReceipt` returns `Enum.ProductPurchaseDecision`. Grant from a server receipt callback. The product prompt's finished event only describes the prompt. [MarketplaceService reference](https://create.roblox.com/docs/reference/engine/classes/MarketplaceService)

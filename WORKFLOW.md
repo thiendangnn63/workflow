@@ -20,6 +20,8 @@ Full design and rationale: `IMPLEMENTATION_PLAN.md` in this folder.
 
 Stage 0 (skill research) runs once to fill `skills/` and is refreshed when Roblox changes something important.
 
+For a live update, use the [game design skill](skills/roblox-game-design/SKILL.md) and take the [update brief](templates/UPDATE.template.md) to Gate 1.
+
 ## Where things are
 
 In this folder:
@@ -27,11 +29,11 @@ In this folder:
 - `templates/`: files copied into each game repo's `.workflow/` at kickoff
 - `assets/` and `assets/ASSETS.md`: reusable assets and their catalog (being built)
 - `routing/ROUTING.md`: which agent does which kind of task (being built)
-- `scripts/`: kickoff and feature-start scripts (being built); the check script ships in the skeleton as `.lune/check.luau`
+- `scripts/`: `kickoff` starts a game repo (`./scripts/kickoff MyGame` in Git Bash, `.\scripts\kickoff.ps1 MyGame` in PowerShell; `--adopt` adds missing files to an existing game, `--no-install` skips Rokit and Lune). `install-skills` links every skill into `~/.claude/skills` and `~/.agents/skills` (`bash scripts/install-skills --junction-only`; `--uninstall` before moving this folder). `feature-start` is still to be built. The check script ships in the skeleton as `.lune/check.luau`
 
 In a game repo:
 - `.workflow/STATE.md`: current stage, current feature, decisions, blockers. **Read it first.**
-- `.workflow/GDD.md`: the locked design. Build to it.
+- `.workflow/GDD.md` holds the current design and its revision history. Build to it.
 - `.workflow/features/Fn/`: spec and contract (`FEATURE.md`), handoffs (`claude.md`, `codex.md`), `merge.md`, `sessions.md`
 - `.workflow/TEST_CHECKLIST.md`, `POLISH_CHECKLIST.md`, `RELEASE_CHECKLIST.md`
 

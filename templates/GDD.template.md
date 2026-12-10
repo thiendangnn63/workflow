@@ -1,7 +1,14 @@
 # Game Design Document: <Game name>
 
-Status: DRAFT | LOCKED (Gate 1, date)
-After locking, changes go in the decisions log in `STATE.md` as design changes.
+Status: DRAFT | LOCKED (Gate 1, date) | BASELINE (as shipped, date)
+
+## Revision history
+
+Keep the GDD body current. For each approved update, amend the body and add a row linking to its brief under `updates/`. Start an adopted game's history with `BASELINE (as shipped, date)` and leave its brief cell empty.
+
+| Version | Date | Change | Update brief |
+|---------|------|--------|--------------|
+| | | | |
 
 ## 1. Pitch
 Two sentences: what the game is and why someone would play it.

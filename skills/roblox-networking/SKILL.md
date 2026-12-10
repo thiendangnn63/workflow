@@ -22,4 +22,6 @@ Use `roblox-development` for Studio targeting and multi-client verification. Tra
 
 Exercise validation and limiting with local unit tests. Use two Studio clients to verify the real action, recipient scope, reconnect and convergence under the relevant network conditions. Report server state and client observations separately.
 
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
+
 See [Creator Hub boundary validation](https://create.roblox.com/docs/scripting/security/client-server-boundary), [instance streaming](https://create.roblox.com/docs/workspace/streaming), and [Server Authority](https://create.roblox.com/docs/projects/server-authority).

@@ -32,11 +32,13 @@ Only things that are expensive to reverse. Each: what, options, the default the 
 -
 
 ## Decisions log
-Choices agents made where the GDD was silent, and design changes after Gate 1. Newest first.
+Choices made where the GDD was silent, design changes after Gate 1, and changes worth remembering. Append one row each, oldest first. Leave implementation details in Git. Skip formatting and routine reruns.
 
-| Date | Who | Decision | Why |
-|------|-----|----------|-----|
-| | | | |
+| Date | Who | Skill | What changed | Why | Files touched |
+|------|-----|-------|--------------|-----|---------------|
+| | | | | | |
+
+<!-- Example row: | 2026-12-10 | Codex | roblox-ui | Restored shop focus on close | Let gamepad players resume navigation | `src/client/Shop.luau` | -->
 
 ## Routing lessons
 What went well or badly per agent and task type, to copy into the workflow's `routing/ROUTING.md`.

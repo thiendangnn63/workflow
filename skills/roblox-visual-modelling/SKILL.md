@@ -15,6 +15,8 @@ Keep Studio interaction inside Roblox Studio MCP. Leave desktop input and window
 4. **Revise a named issue and recapture.** Say what appears in which view, then change the source and rerun the same views. Check the exact export or synced model in the destination place for scale, lighting, placement, collision, and gameplay clearance. In furnished rooms, inspect floor seams at player height and check adjacent furniture footprints together in plan. Verify clearances around stools with seating, table overhangs, and circulation all present. For a modular kit, place enough adjacent pieces to show seams and corners under normal play.
 5. **Hand off the evidence.** Link the editable source and verified build. Record the filename and revision used for each capture and playtest, and identify any offline renders. If the export changes after a check, rerun the affected check or identify the earlier export it covered. Record the part count when evaluating repeated placement and measure expected scene density before setting a production budget. Keep any human sign-off in the existing project checklist.
 
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
+
 ## Approved examples
 
 Open the standalone model to inspect its groups and geometry. Use the accompanying captures to see how it reads in context.

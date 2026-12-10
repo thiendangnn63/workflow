@@ -20,6 +20,7 @@ Not for: server-side validation of what a button requests (see `roblox-developme
 Use the framework recorded in the game's `.workflow/STATE.md` or already used by the affected screens. For a new React Luau project, prefer the official `roblox/react` and `roblox/react-roblox` Wally packages. Plain Instances and Vide also fit this workflow.
 
 - Keep the React runtime, renderer and test renderer compatible. Verify what the affected tree actually imports and check `wally.lock` after changing dependencies. Keep one React runtime per rendered tree. See [components and theming](references/components-and-theming.md).
+- Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
 
 ## Rules
 

@@ -24,4 +24,6 @@ Use `roblox-development` for Studio target selection and sync. Start with the ga
 
 Run the project's existing check command and report what it covers. If adding `luau-lsp` analysis, regenerate a matching Rojo sourcemap, supply Roblox type definitions and the project's configured aliases and solver settings, and prove resolution with the pinned versions. Check startup in the intended Studio place, including a player already present and a failed required dependency when relevant.
 
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.
+
 See [Rojo sync details](https://rojo.space/docs/v7/sync-details/), [ModuleScript](https://create.roblox.com/docs/reference/engine/classes/ModuleScript), and the [Plant reference project](https://create.roblox.com/docs/resources/plant-reference-project) for an example of single-entry tradeoffs.

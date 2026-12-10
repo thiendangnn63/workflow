@@ -23,3 +23,5 @@ Use `roblox-development` for the baseline persistence and Studio guidance. Ident
 ## Verify persistence
 
 Use fakes for load errors, replay, partial migration, ambiguous writes and session loss. Verify real adapter behavior in a separate test universe with known store names and scopes. Test representative old and future-version records, failed teleport recovery if used, and restarts around any operation that can grant or remove value.
+
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.

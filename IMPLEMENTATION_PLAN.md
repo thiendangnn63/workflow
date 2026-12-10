@@ -193,7 +193,8 @@ Agents add every human-testable behavior they build to `TEST_CHECKLIST.md` as th
 
 ### 5.4 Helper scripts to write
 
-- `scripts/kickoff` — create the game repo from `templates/project-skeleton`, copy templates into `.workflow/`, set the repo's git identity to the personal account `thiendangnn63`.
+- `scripts/kickoff <game-name> [target-directory] [repo-name]` (or `.\scripts\kickoff.ps1`) — done. Copies the skeleton and workflow templates, sets repo-local git identity and remote for the personal account `thiendangnn63`, runs `rokit install` and `lune run check`. `--adopt` keeps existing files and git settings and adds `.workflow/UPDATE.md`; `--no-install` skips the tool steps. Creating the GitHub repo, committing and pushing stay manual.
+- `scripts/install-skills` — done. Links every `skills/<name>` into `~/.claude/skills` and `~/.agents/skills` as directory junctions; `--uninstall` removes only those.
 - `scripts/feature-start Fn` — create the three branches and two worktrees.
 - `lune run check` (lives in the game repo as `.lune/check.luau`, from the skeleton) — `stylua --check`, `selene`, `rojo build`, Lune tests, engine tests (not wired yet); prints progress (done/total, elapsed) and exits non-zero on any failure. Both agents run the same script, so "it passes" means the same thing for both.
 

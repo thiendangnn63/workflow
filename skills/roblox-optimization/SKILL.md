@@ -21,3 +21,5 @@ Use [roblox-performance](../roblox-performance/SKILL.md) to identify the bottlen
 - **Script time, replication, or retained memory.** Reduce the frequency or quantity of measured work. Replace polling with change-driven updates, cache with an explicit invalidation point, or split a burst if the resulting latency stays acceptable. Send authoritative state changes at the necessary cadence and render cosmetic effects locally when clients have enough information. For growth after repeated cycles, fix the lifetime owner of connections, tasks, or instances and rerun the cycle. [Script, replication, and memory costs](https://create.roblox.com/docs/performance-optimization/improve)
 
 In the handoff, name the exact candidate, summarize the measured gain and tradeoff, and link the captures and regression checks. Asset counts and Studio samples can support a hypothesis. Use representative runtime measurements for claims about device performance or capacity.
+
+Append one Decisions log row in `.workflow/STATE.md` for each decision or change worth remembering, with the date, who, skill name, what changed, why, and files touched. Skip formatting and routine reruns.

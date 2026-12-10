@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -e
+
+script_dir=$(cd -- "$(dirname -- "$0")" && pwd)
+exec powershell.exe -NoProfile -File "$script_dir/kickoff.ps1" "$@"
